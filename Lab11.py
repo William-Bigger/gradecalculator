@@ -101,7 +101,7 @@ while True:
 
         print(
             f'''Min: {low_grade:.0f}%
-Avg: {avg:.0f}%
+Avg: {avg//1:.0f}%
 Max: {high_grade:.0f}%
     ''')
     elif a == 3:
