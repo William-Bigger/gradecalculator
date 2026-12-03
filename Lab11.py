@@ -38,11 +38,6 @@ for line in lines:
         assignment_point_dict[current_id] = pts
     i += 1
 
-print(assignment_name_dict)
-print(assignment_point_dict)
-print(id_dict)
-
-
 submissions = os.listdir('data/submissions')
 for submission in submissions:
     file = open(f'data/submissions/{submission}', 'r')
@@ -63,9 +58,6 @@ for submission in submissions:
         assignment_grade_dict[assignment_id].append(percentage)
     else:
         assignment_grade_dict[assignment_id] = [percentage]
-
-print(grade_dict)
-print(assignment_grade_dict)
 
 
 print(
